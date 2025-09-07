@@ -1,0 +1,30 @@
+.scroller {
+  overflow: hidden;
+  width: auto;
+  padding: 20px;
+}
+
+.scroller_inner {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 60s linear infinite;
+  align-items: flex-start; /* ensures row items only take their own height */
+}
+
+.scrollimg {
+  margin: 0 20px;
+  object-fit: contain;
+  height: auto; /* or a fixed height like 100px */
+}
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* .scroller:hover .scroller_inner {
+  animation-play-state: paused;
+  cursor: grab;
+} */
